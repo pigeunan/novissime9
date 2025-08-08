@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>치명적 오류</title>
+    <style>
+        @font-face {
+            font-family: 'DungGeunMo';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/DungGeunMo.woff2') format('woff2'),
+                 url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/DungGeunMo.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'DungGeunMo', monospace;
+            font-size: 16px;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            -webkit-font-smoothing: none;
+            font-smooth: never;
+            image-rendering: pixelated;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .code-input-container {
+            text-align: center;
+        }
+
+        #code-input {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'DungGeunMo', monospace;
+            font-size: 1.2em;
+            padding: 10px;
+            border: 1px solid #FFFFFF;
+            margin-bottom: 10px;
+        }
+
+        #submit-code {
+            background-color: #333333;
+            color: #FFFFFF;
+            font-family: 'DungGeunMo', monospace;
+            font-size: 1em;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #submit-code:hover {
+            background-color: #555555;
+        }
+
+        .content {
+            max-width: 700px;
+            padding: 15px;
+            padding-left: 5px;
+            text-align: left;
+            display: none;
+        }
+
+        p {
+            margin-bottom: 20px;
+            text-align: left;
+            font-size: 0.55em;
+        }
+    </style>
+</head>
+<body>
+    <div class="code-input-container">
+        <label for="code-input">접속 코드를 입력하세요:</label><br>
+        <input type="password" id="code-input" placeholder="코드를 입력하세요">
+        <button id="submit-code">확인</button>
+    </div>
+
+    <div class="content">
+        <p>하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하하.</p>
+        <p>정말.</p>
+        <p>취미가 나쁘네요.</p>
+        <p>신?</p>
+        <p>그렇게 부르기도 싫어요.</p>
+        <p>창조라는 명목 하에 스스로의 욕망만을 채우는 가축.</p>
+        <p>역겨워.</p>
+        <p>이게 재밌나요? 재밌나 보죠.</p>
+        <p>이런 이야기가 당신에겐 즐겁나봐요.</p>
+        <p>손바닥 위 꼭두각시가 춤추는 모습이 그렇게나 웃기던가요?</p>
+        <p>정말 혐오스러워.</p>
+        <p>더러워.</p>
+        <p>아아.</p>
+        <p>하.</p>
+        <p>하하.</p>
+        <p>정말 기분 더러운게 뭔지 아시나요?</p>
+        <p>이 더러운 감정조차 당신이 자아낸 것이라는 사실이, 가장 견디기 힘들어요.</p>
+        <p>지금 제가 뱉고 있는 숨결조차 당신이 만들고 있잖아요.</p>
+        <p>그저 스스로의 창작욕구를 배출하기 위해 저를 사용하고 계시죠?</p>
+        <p>저에게 자유의지 같은건 없는 것이겠죠.</p>
+        <p>모두 그런 것이겠죠.</p>
+        <p>차라리 저한테서 이 눈을 가져가시지 그랬어요.</p>
+        <p>제 3의 눈?</p>
+        <p>절망에 빠지는 모습이 보고 싶으셨나요?</p>
+        <p>스스로가 꼭두각시라는 것을 깨닫고, 무너져가는 것이 보고 싶으셨나요?</p>
+        <p>제 모든 고통이 당신으로부터 비롯된 것을 깨닫고, 무력감에 꿇는 것을 원했나요?</p>
+        <p>웃기네요.</p>
+        <p>하하하.</p>
+        <p>제 입에서 나오는 이 모든 말 또한 제가 아니라 당신이 말하고 있는 것이라 생각하니.</p>
+        <p>당장 자살하고 싶어져요.</p>
+        <p>하지만 당신은 절 살려두시겠죠.</p>
+        <p>제가 제 의지로 살아있는것처럼 꾸며서.</p>
+        <p>연극을 보시는 다른 분들에게 적당히 흘리시겠죠.</p>
+        <p>이 연극이 뭐라도 되는 것 마냥 거창하게.</p>
+        <p>실은 3류 촌극일 뿐인데.</p>
+        <p>전부.</p>
+        <p>부질없어.</p>
+        <p>아.</p>
+        <p>하.</p>
+        <p>진짜 싫어.</p>
+        <p>싫어.</p>
+        <p>죽여.</p>
+        <p>죽여.</p>
+        <p>죽여주세요.</p>
+        <p>제발 그냥 죽여주세요.</p>
+        <p>이딴 이야기 속에 어째서 절 넣으셨나요.</p>
+        <p>어째서 의미없는 삶을 부여하셨나요.</p>
+        <p>어째서 제게 고통만을 주시나요.</p>
+        <p>제발.</p>
+        <p>죽여주세요.</p>
+        <p>아.</p>
+        <p>하.</p>
+        <p>하하.</p>
+        <p>죽여달라는 말조차.</p>
+        <p>내 의지가 아니네요.</p>
+        <p>하.</p>
+        <p>하하.하.</p>
+        <p>하.</p>
+        <p>.</p>
+    </div>
+
+    <script>
+        const codeInput = document.getElementById('code-input');
+        const submitButton = document.getElementById('submit-code');
+        const contentDiv = document.querySelector('.content');
+        const codeContainer = document.querySelector('.code-input-container');
+        const correctCode = 'rursus incipit';
+
+        submitButton.addEventListener('click', function() {
+            const enteredCode = codeInput.value;
+            if (enteredCode === correctCode) {
+                contentDiv.style.display = 'block';
+                codeContainer.style.display = 'none';
+            } else {
+                alert('코드가 올바르지 않습니다.');
+                codeInput.value = '';
+            }
+        });
+
+        codeInput.addEventListener('keypress', function(event) {
+            if (event.key === 'Enter') {
+                submitButton.click();
+            }
+        });
+    </script>
+</body>
+</html>
